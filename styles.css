@@ -1,0 +1,59 @@
+/* Simple styling for the Pong game */
+:root{
+    --bg: #0f1724;
+    --accent: #11aabb;
+    --muted: #9aa4b2;
+  }
+  
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+  
+  body {
+    background: linear-gradient(180deg, #061021 0%, var(--bg) 100%);
+    color: #e6eef6;
+    height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 20px;
+  }
+  
+  #game-wrapper {
+    text-align: center;
+    max-width: 900px;
+    width: 100%;
+  }
+  
+  #scoreboard{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    color: var(--accent);
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+  
+  #scoreboard #center-text{
+    color: var(--muted);
+    font-weight: 600;
+    font-size: 14px;
+  }
+  
+  canvas#game {
+    width: 100%;
+    max-width: 900px;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(3,6,10,0.6);
+    display: block;
+    margin: 0 auto;
+    cursor: crosshair;
+  }
+  
+  /* center dashed line */
+  canvas#game::after {}
+  
+  /* instructions */
+  #instructions{
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 13px;
+  }
